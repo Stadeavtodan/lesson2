@@ -1,0 +1,8 @@
+# ninja log v5
+88	927	7792194414035068	CMakeFiles/lesson_1.dir/Date.cpp.obj	12a7050ade5b746c
+4	960	7792225735522538	CMakeFiles/lesson_1.dir/main.cpp.obj	14b188c69296ea4b
+961	1076	7792225736633394	lesson_1.exe	44b6a404b8e07c77
+4	1228	7792224192050863	CMakeFiles/lesson_1.dir/Product.cpp.obj	28919d0f8a7f1b9c
+6	1003	7792239155225766	CMakeFiles/lesson_1.dir/main.cpp.obj	14b188c69296ea4b
+4	1244	7792239157017242	CMakeFiles/lesson_1.dir/Shop.cpp.obj	c575951a440e4612
+1245	1486	7792239160019239	lesson_1.exe	5c4ff6afd9499255
